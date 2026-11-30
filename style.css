@@ -1,0 +1,11 @@
+body{
+text-align: center;
+background-image: url('pinkwall.jpg');
+
+}
+
+a {
+  text-decoration: none;
+  color: rgb(240, 6, 174);
+  font-size: 20px;
+}
