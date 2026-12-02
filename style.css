@@ -1,6 +1,8 @@
 body{
 text-align: center;
 background-image: url('pinkwall.jpg');
+border: groove 20px;
+border-color: #fff;
 
 }
 
