@@ -1,5 +1,6 @@
 body{
 text-align: center;
+font-family: ('minecraft') 
 background-image: url('pinkwall.jpg');
 
 }
@@ -8,4 +9,9 @@ a {
   text-decoration: none;
   color: rgb(240, 6, 174);
   font-size: 20px;
+}
+
+@font-face {
+  font-family: ('minecraft');
+  src: url('minecraft.ttf');
 }
