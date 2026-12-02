@@ -1,6 +1,6 @@
 body{
 text-align: center;
-font-family: ('minecraft') 
+font-family: 'minecraft';
 background-image: url('pinkwall.jpg');
 
 }
@@ -12,6 +12,6 @@ a {
 }
 
 @font-face {
-  font-family: ('minecraft');
+  font-family: 'minecraft';
   src: url('minecraft.ttf');
 }
