@@ -22,3 +22,7 @@ a {
   font-family: 'minecraft';
   src: url('minecraft.ttf');
 }
+
+image {
+  border: ridge 5px #FFCBDD;
+}
