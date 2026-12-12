@@ -102,3 +102,35 @@ image {
     margin: 15px;
 }
 
+/* WELCOME CARD */
+
+.welcome-card {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    border: groove 10px #FFCBDD;
+    background-color: rgba(255, 203, 221, 0.25);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+}
+
+.welcome-card h1 {
+    margin-top: 10px;
+}
+
+.welcome-card h2 {
+    color: white;
+}
+
+.welcome-card p {
+    color: white;
+    font-size: 18px;
+}
+
+/* NAVIGATION INSIDE WELCOME CARD */
+
+.welcome-card .portfolio-nav {
+    margin-bottom: 5px;
+}
+
