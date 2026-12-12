@@ -134,3 +134,60 @@ image {
     margin-bottom: 5px;
 }
 
+
+/* SEMI-TRANSPARENT WEBSITE CARDS */
+
+.website-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* Individual website cards */
+
+.website-list > div {
+    background-color: rgba(255, 203, 221, 0.45);
+    border: groove 6px #FFCBDD;
+    box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.2);
+    padding: 25px;
+    width: 250px;
+    min-height: 150px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+/* Card hover effect */
+
+.website-list > div:hover {
+    background-color: rgba(255, 203, 221, 0.75);
+    transform: translateY(-8px);
+}
+
+/* Card headings */
+
+.website-list h3 {
+    color: white;
+}
+
+/* Card descriptions */
+
+.website-list p {
+    color: white;
+    font-size: 16px;
+}
+
+/* Website links */
+
+.website-list a {
+    color: rgb(240, 6, 174);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.website-list a:hover {
+    text-decoration: underline;
+}
+
+
