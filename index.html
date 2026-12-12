@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,34 +7,144 @@
     <title> Code Portfolio | A Look Into My World </title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     
 <h1>arnellecomrie.github.io</h1>
     
 <h2> Welcome To My World - Crazy, Messy & Fun!</h2> 
+
 <p>Each piece depicts my in the moment creativity and is here for your viewing pleasure! </p>
 
-<h3>That's All Folks- Arnelle X Looney Tunes</h3>
-<p> colorful warp of reality that you can get lost in and reset dopamine!</p>
-<img width="498" height="496" alt="Screenshot 2026-10-19 133423" src="https://github.com/user-attachments/assets/531c1bb8-ec05-4dda-9589-fa1d41535e71" />
 
-<h4>Eyelighted <h4>
-<p> characters staring into your soul from different perspectives.</p>
-<img width="400" height="404" alt="Screenshot 2026-10-19 130442" src="https://github.com/user-attachments/assets/d88a7757-b7f8-40a6-8447-30ba67dcb385" />
+<!-- NAVIGATION TABS -->
 
-<h5>Witch Witch Broom </h5>
-<p>A spooky twist on the duck game from class.</p>
+<nav class="portfolio-nav">
 
-<a href="https://arnellecomrie.github.io/Spooky-Season/">Spooky Season</a>
-<img width="1172" height="275" alt="Screenshot 2026-10-27 164238" src="https://github.com/user-attachments/assets/c371d733-dc2c-41d9-a6fc-d04813fddb20" />
+    <button class="tab-btn active" onclick="openTab('screenshots', this)">
+        Screenshots & GIFs
+    </button>
+
+    <button class="tab-btn" onclick="openTab('websites', this)">
+        My Websites
+    </button>
+
+</nav>
 
 
-<h6>Yaadie Trivia</h6>
-</p>An Island themed twist on the code trivia from class</p>
-<a href="https://arnellecomrie.github.io/Yaadie-Trivia/">Yaadie Trivia</a>
-    
-<img width="719" height="252" alt="Screenshot 2026-11-09 143934" src="https://github.com/user-attachments/assets/9fb63b78-da0d-41b8-9303-77e5e770b728" />
- 
+<!-- SCREENSHOTS & GIFS TAB -->
+
+<section id="screenshots" class="tab-content active">
+
+    <h3>That's All Folks- Arnelle X Looney Tunes</h3>
+
+    <p> colorful warp of reality that you can get lost in and reset dopamine!</p>
+
+    <img width="498" height="496" alt="Screenshot 2026-10-19 133423" src="https://github.com/user-attachments/assets/531c1bb8-ec05-4dda-9589-fa1d41535e71" />
+
+
+    <h4>Eyelighted</h4>
+
+    <p> characters staring into your soul from different perspectives.</p>
+
+    <img width="400" height="404" alt="Screenshot 2026-10-19 130442" src="https://github.com/user-attachments/assets/d88a7757-b7f8-40a6-8447-30ba67dcb385" />
+
+
+    <h5>Witch Witch Broom </h5>
+
+    <p>A spooky twist on the duck game from class.</p>
+
+    <img width="1172" height="275" alt="Screenshot 2026-10-27 164238" src="https://github.com/user-attachments/assets/c371d733-dc2c-41d9-a6fc-d04813fddb20" />
+
+
+    <h6>Yaadie Trivia</h6>
+
+    <p>An Island themed twist on the code trivia from class</p>
+
+    <img width="719" height="252" alt="Screenshot 2026-11-09 143934" src="https://github.com/user-attachments/assets/9fb63b78-da0d-41b8-9303-77e5e770b728" />
+
+</section>
+
+
+
+<!-- MY WEBSITES TAB -->
+
+<section id="websites" class="tab-content">
+
+    <h2>My Websites</h2>
+
+    <p>Take a look at my interactive website creations!</p>
+
+
+    <div class="website-list">
+
+        <div>
+            <h3>Spooky Season</h3>
+
+            <p>A spooky twist on the duck game from class.</p>
+
+            <a href="https://arnellecomrie.github.io/Spooky-Season/" target="_blank">
+                Visit Spooky Season
+            </a>
+        </div>
+
+
+        <div>
+            <h3>Yaadie Trivia</h3>
+
+            <p>An Island themed twist on the code trivia from class.</p>
+
+            <a href="https://arnellecomrie.github.io/Yaadie-Trivia/" target="_blank">
+                Visit Yaadie Trivia
+            </a>
+        </div>
+
+
+        <div>
+            <h3>Main Portfolio</h3>
+
+            <p>Explore my creative coding and design work.</p>
+
+            <a href="https://arnellecomrie.github.io/" target="_blank">
+                Visit Main Portfolio
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- JAVASCRIPT FOR NAVIGATION -->
+
+<script>
+
+function openTab(tabName, button) {
+
+    // Hide all tab sections
+    const sections = document.querySelectorAll(".tab-content");
+
+    sections.forEach(section => {
+        section.classList.remove("active");
+    });
+
+    // Remove active styling from buttons
+    const buttons = document.querySelectorAll(".tab-btn");
+
+    buttons.forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    // Display selected section
+    document.getElementById(tabName).classList.add("active");
+
+    // Highlight selected button
+    button.classList.add("active");
+
+}
+
+</script>
+
 
 </body>
 </html>
